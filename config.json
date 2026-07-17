@@ -1,0 +1,9 @@
+{
+  "inputDir": "./input",
+  "outputDir": "./output",
+  "quality": 80,
+  "minWidthForResponsive": 1200,
+  "responsiveWidths": [1024, 640],
+  "maxConcurrency": 4,
+  "supportedExtensions": [".png", ".jpg", ".jpeg", ".webp", ".avif", ".tiff", ".gif", ".svg"]
+}

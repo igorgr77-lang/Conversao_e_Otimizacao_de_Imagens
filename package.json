@@ -1,0 +1,28 @@
+{
+  "name": "conversao-e-otimizacao-de-imagens",
+  "version": "1.0.0",
+  "description": "Ferramenta CLI com Watcher para conversão e otimização inteligente de imagens em WebP para desenvolvimento web.",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "watch": "tsx src/index.ts watch",
+    "build:images": "tsx src/index.ts build",
+    "typecheck": "tsc --noEmit",
+    "start": "npm run watch"
+  },
+  "keywords": ["webp", "image-optimization", "sharp", "watcher", "cli", "responsive-images"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "commander": "^13.1.0",
+    "p-limit": "^6.2.0",
+    "picocolors": "^1.1.1",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
